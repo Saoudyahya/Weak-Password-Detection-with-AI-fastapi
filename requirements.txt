@@ -1,0 +1,24 @@
+# Core API Dependencies
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+python-multipart==0.0.6
+
+# ML Models (already required for analyzer)
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+lightgbm>=4.0.0
+
+# Visualization (for analyzer)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Testing
+requests>=2.31.0
+
+# Optional: Production extras
+# gunicorn==21.2.0  # For production deployment
+# slowapi==0.1.9    # For rate limiting
+# redis==5.0.1      # For caching
