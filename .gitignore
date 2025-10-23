@@ -1,0 +1,6 @@
+# Model files
+password_models/complete_analyzer.pkl
+password_models/*.pkl
+
+# Keep only metadata
+!password_models/metadata.pkl
